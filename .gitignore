@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets
+*.env
+.env
+
+# Conversation state
+.conversation_history.json
+
+# Outputs (optional - uncomment to exclude)
+# outputs/
+
+# Attachment directories (may contain large/binary files)
+prompt_images/
+prompt_pdfs/
+prompt_files/

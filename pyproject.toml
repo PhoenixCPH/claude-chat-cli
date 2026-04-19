@@ -1,0 +1,9 @@
+[project]
+name = "claude-chat"
+version = "0.1.0"
+description = "A powerful terminal-based chat client for Claude Opus 4.7"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=0.96.0",
+]
